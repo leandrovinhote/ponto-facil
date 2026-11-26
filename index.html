@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Ponto Fácil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Ponto Fácil</h1>
+            <p>Controle de jornada de trabalho</p>
+        </header>
+
+        <section class="relogio">
+            <h2 id="hora">00:00:00</h2>
+            <p id="data"></p>
+        </section>
+
+        <section class="painel">
+
+            <div class="camera">
+                <video id="video" autoplay playsinline muted hidden></video>
+                <p id="aviso-camera">Câmera desativada</p>
+                <canvas id="canvas" hidden></canvas>
+            </div>
+
+            <button id="btn-registro" class="entrada">
+                Registrar Entrada
+            </button>
+
+            <p id="mensagem" role="status" aria-live="polite">
+                Aguardando registro
+            </p>
+
+        </section>
+
+        <section class="historico">
+            <h2>Histórico de hoje</h2>
+            <div id="lista-registros"></div>
+        </section>
+
+    </main>
+
+    <script src="js/camera.js" defer></script>
+    <script src="js/gps.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
