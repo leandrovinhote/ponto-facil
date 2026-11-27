@@ -1,4 +1,4 @@
-const CACHE = "ponto-facil-v1";
+const CACHE = "ponto-facil-v2";
 
 const ARQUIVOS = [
     "./",

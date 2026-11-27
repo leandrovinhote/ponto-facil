@@ -12,13 +12,29 @@
     <main class="container">
 
         <header>
-            <h1>Ponto Fácil</h1>
-            <p>Controle de jornada de trabalho</p>
+            <div>
+                <h1>Ponto Fácil</h1>
+                <p>Controle de jornada de trabalho</p>
+            </div>
+
+            <span id="conexao" class="conexao"></span>
         </header>
 
         <section class="relogio">
             <h2 id="hora">00:00:00</h2>
             <p id="data"></p>
+        </section>
+
+        <section class="resumo">
+            <div class="card">
+                <p>Status da jornada</p>
+                <h3 id="status-jornada">Fora do expediente</h3>
+            </div>
+
+            <div class="card">
+                <p>Horas trabalhadas hoje</p>
+                <h3 id="total-horas">00h 00min</h3>
+            </div>
         </section>
 
         <section class="painel">
@@ -33,6 +49,10 @@
                 Registrar Entrada
             </button>
 
+            <p class="aviso-localizacao">
+                A localização será capturada no registro
+            </p>
+
             <p id="mensagem" role="status" aria-live="polite">
                 Aguardando registro
             </p>
@@ -40,8 +60,14 @@
         </section>
 
         <section class="historico">
-            <h2>Histórico de hoje</h2>
+
+            <div class="titulo-historico">
+                <h2>Histórico de hoje</h2>
+                <span id="quantidade">0 registros</span>
+            </div>
+
             <div id="lista-registros"></div>
+
         </section>
 
     </main>

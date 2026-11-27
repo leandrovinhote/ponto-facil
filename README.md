@@ -11,7 +11,12 @@ Desenvolver um sistema de registro de ponto para funcionários que trabalham em 
 - Registro de entrada e saída.
 - Captura automática de foto pela câmera.
 - Captura da latitude e longitude.
-- Histórico diário de registros.
+- Relógio em tempo real.
+- Status da jornada de trabalho.
+- Cálculo das horas trabalhadas no dia.
+- Histórico diário com data e horário.
+- Visualização dos detalhes de cada registro.
+- Indicador de conexão online e offline.
 - Armazenamento local dos dados.
 - Interface responsiva.
 - Funcionamento offline após o primeiro acesso.
@@ -27,6 +32,10 @@ Desenvolver um sistema de registro de ponto para funcionários que trabalham em 
 - LocalStorage
 - Service Worker
 
+## Acesso ao projeto
+
+https://leandrovinhote.github.io/ponto-facil/
+
 ## Como executar
 
 1. Baixe ou clone o repositório.
@@ -37,13 +46,25 @@ Desenvolver um sistema de registro de ponto para funcionários que trabalham em 
 
 O projeto precisa ser executado em localhost ou HTTPS para acessar as APIs do navegador.
 
+## Organização dos arquivos
+
+- index.html: estrutura da página.
+- css/style.css: estilização da interface.
+- js/camera.js: captura da foto.
+- js/gps.js: captura da localização.
+- js/storage.js: armazenamento dos registros.
+- js/script.js: lógica principal do sistema.
+- sw.js: funcionamento offline.
+
 ## Principais desafios
 
-- Trabalhar com operações assíncronas da câmera e da localização.
-- Converter a imagem da câmera em Base64 utilizando Canvas.
+- Trabalhar com operações assíncronas.
+- Manipular os elementos do DOM.
+- Converter a imagem da câmera em Base64.
 - Tratar erros e permissões do navegador.
 - Armazenar os registros no LocalStorage.
-- Permitir o funcionamento offline utilizando Service Worker.
+- Calcular as horas trabalhadas.
+- Permitir o funcionamento offline.
 
 ## Observações
 
@@ -52,6 +73,8 @@ A aplicação realiza a captura facial como comprovante do registro, sem reconhe
 A localização offline depende dos recursos disponíveis no dispositivo.
 
 Os registros ficam armazenados no navegador utilizado.
+
+O indicador de conexão utiliza o estado de rede informado pelo navegador.
 
 ## Equipe
 
